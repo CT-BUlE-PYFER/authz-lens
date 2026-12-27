@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "authz-lens"
+version = "0.1.0"
+description = "Authorization-gate analyzer for WordPress plugins (nonce-only, role-as-capability, missing exit after redirect)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "CT-BUlE-PYFER" }]
+keywords = ["wordpress", "security", "static-analysis", "authorization"]
+
+[project.scripts]
+authz-lens = "authz_lens.cli:main"
+
+[tool.setuptools]
+packages = ["authz_lens"]

@@ -1,0 +1,10 @@
+# gsheetconnector-ninja-forms: 27 php files, 9 scanned, 24 handlers, 9 findings (0.1s)
+[AUTHZ_NONCE_ONLY] gsheetconnector-ninja-forms\includes\class-njform-adds.php:23 wp_ajax_njform_gs_set_auth_expired_adds_interval -> njform_gs_set_auth_expired_adds_interval [subscriber] sinks=update_option gates=nonce:check_ajax_referer
+[AUTHZ_NONCE_ONLY] gsheetconnector-ninja-forms\includes\class-njform-adds.php:24 wp_ajax_njform_gs_close_auth_expired_adds_interval -> njform_gs_close_auth_expired_adds_interval [subscriber] sinks=update_option gates=nonce:check_ajax_referer
+[AUTHZ_NONCE_ONLY] gsheetconnector-ninja-forms\includes\class-njforms-integration.php:20 wp_ajax_deactivate_nj_integation -> deactivate_nj_integation [subscriber] sinks=delete_option gates=nonce:check_ajax_referer
+[AUTHZ_NONCE_ONLY] gsheetconnector-ninja-forms\includes\class-njforms-integration.php:25 wp_ajax_set_upgrade_notification_interval -> set_upgrade_notification_interval [subscriber] sinks=update_option gates=nonce:check_ajax_referer
+[AUTHZ_NONCE_ONLY] gsheetconnector-ninja-forms\includes\class-njforms-integration.php:26 wp_ajax_close_upgrade_notification_interval -> close_upgrade_notification_interval [subscriber] sinks=update_option gates=nonce:check_ajax_referer
+[AUTHZ_NONCE_ONLY] gsheetconnector-ninja-forms\includes\class-njforms-integration.php:32 wp_ajax_nf_dismiss_notice -> nf_dismiss_notice [subscriber] sinks=update_option gates=nonce:wp_verify_nonce
+[AUTHZ_NONCE_ONLY] gsheetconnector-ninja-forms\includes\class-njforms-integration.php:35 wp_ajax_nf_snooze_notice -> nf_snooze_notice [subscriber] sinks=update_option gates=nonce:wp_verify_nonce
+[AUTHZ_NONCE_ONLY] gsheetconnector-ninja-forms\includes\class-njforms-integration.php:38 wp_ajax_nj_clear_error_logs -> nj_clear_error_logs [subscriber] sinks=$wpdb->query(write) gates=nonce:wp_verify_nonce
+[AUTHZ_NONCE_ONLY] gsheetconnector-ninja-forms\includes\class-njforms-integration.php:41 wp_ajax_nf_save_uninstall_settings -> nf_save_uninstall_settings [subscriber] sinks=update_option gates=nonce:check_ajax_referer

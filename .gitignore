@@ -1,0 +1,4 @@
+_\_pycache\_\_/
+*.pyc
+data/corpus_run.log
+
